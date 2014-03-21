@@ -19,6 +19,29 @@ See the [templates page](_pages/) for the list of changes to each templates, for
 
 [aerotwist]: http://aerotwist.com/blog/my-performance-audit-workflow/
 
+#### Baseline results from performance testing:
+
+- Results from [Web Page Test](http://www.webpagetest.org/result/140306_0S_6PV/)
+- Results from [Google Pagespeed Insights](http://developers.google.com/speed/pagespeed/insights/?url=www.ucsc.edu&tab=mobile):
+
+|Mobile|Desktop|
+| --- | --- |
+|55/100|69/100|
+
+**Should Fix**:
+
+- Eliminate render-blocking JavaScript and CSS in above-the-fold content.
+- Leverage browser caching
+
+**Consider Fixing**:
+
+- Enable compression
+- Prioritize visible content
+- Optimize images
+- Minify JavaScript
+- Minify CSS
+- Minify HTML
+
 ### Philosophy
 
 1. [The Web Continuum][adactio] - Jeremy Keith describing the continuum of support for browsers. Start with the browsers and create reasonable/rational fall backs for the others.
