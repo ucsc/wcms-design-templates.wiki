@@ -47,7 +47,7 @@ See the [templates page](_pages/) for the list of changes to each templates, for
 1. [The Web Continuum][adactio] - Jeremy Keith describing the continuum of support for browsers. Start with the modern browsers and create reasonable/rational fall backs for the browsers that are behind in functionality. _Everyone gets the content_, but not necessarily the advanced features.
 2. [Accessibility][pastry-box]:
 
-> "Technology in general, and the web specifically, has enabled people with disabilities to do today what was either extremely difficult or even impossible twenty years ago. However, a gulf still between these users' experiences and what we as the designers and builders of the web assume is the way our projects will be perceived."
+> "Technology in general, and the web specifically, has enabled people with disabilities to do today what was either extremely difficult or even impossible twenty years ago. However, a gulf still exists between these users' experiences and what we as the designers and builders of the web assume is the way our projects will be perceived."
 
 [adactio]: http://adactio.com/journal/6692/
 [pastry-box]: https://the-pastry-box-project.net/kevin-miller/2014-february-24
