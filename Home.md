@@ -5,7 +5,7 @@ See the [templates page](_pages/) for the list of changes to each templates, for
 ## References
 
 ### Accessibility
-1. [The Truth About Multiple H1 Tags in the HTML5 Era][h1s] - Multiple h1s on a page are now recommended. They should be the first heading inside of "sectioning" elements, such as `<section>`, `<header>`, `<aside>`, etc.
+1. [The Truth About Multiple H1 Tags in the HTML5 Era][h1s] - Multiple h1s on a page are now recommended. They should be the first heading inside of "sectioning" elements, such as `<section>`, `<article>`, `<header>`, `<aside>`, etc.
 2. ["Click here" and other link text][links] - Why "Click here" and "More" is bad.
 3. [Making Accessible Links][links2] - Best practices for accessible links.  
 
