@@ -2,7 +2,7 @@
 
 See the [templates page](_pages/) for the list of changes to each templates, formats, and blocks.
 
-## References
+## Research and Philosophy
 
 ### Accessibility
 1. [The Truth About Multiple H1 Tags in the HTML5 Era][h1s] - Multiple h1s on a page are now recommended. They should be the first heading inside of "sectioning" elements, such as `<section>`, `<article>`, `<header>`, `<aside>`, etc.
