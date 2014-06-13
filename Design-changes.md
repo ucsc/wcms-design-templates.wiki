@@ -1,3 +1,10 @@
+Noting design changes (accepted or not) to collect the reasoning behind the decisions.
+
+### Content boxes
+
+In the old template, the internal pages banners and content were enclosed in dark boxes. In this version, we;ve enclosed them in lighter boxes (background color is lighter than the page background color). This was done to increase color contrast between text and background.
+
+
 Status            | Description                            | Applies to Pages | Approved By | Notes
 ------------------|----------------------------------------|------------------|-------------|-------
 Approved/Resolved | Remove "Enjoy the View" region         | All              |	Jim & Lisa | n/a		
