@@ -17,3 +17,4 @@ In Review         | Change color of Top Nav text           | All              | 
 In Review         | Remove background color from Top Nav   | All              | n/a | Confirm decision
 Approved/Pending  | Increase text contrast (accessibility) | All              | Jim & Lisa | Final colors TBD
 In Review         | Change billboard image references from boxes to dots  | Home              | n/a | Includes change to blue when highlighted
+Approved/Pending  | Change background color in content & image areas | All    | Jim & Lisa | Final colors TBD
