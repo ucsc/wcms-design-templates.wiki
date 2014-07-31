@@ -1,0 +1,14 @@
+Image Type | Current Size | New Size
+-----------|--------------|--------------
+| Home Page Billboard | 780w x 250h | 1024w x 320h |
+| Administrative Home Page | 568w x 246h |  |
+| Banner Image (two-column) | 550w	x 250h | 740w x 300h |
+| Banner Image (one-column) | 780w | 1054w |
+| Home Page News Article Thumbnail | 80w x 80h | 80w x 80h |
+| Home Page News Article Lead Image | 536w | 500w |
+| Home Page Featured Profile Thumbnail | 216w x 90h | 300w x 120h | 
+| Home Page Featured Profile Lead Image	| 536w | 500w |
+| Home Page Slideshow Thumbnail	| 72w x 72h | 100w x 100h |
+| Gallery Page Thumbnail | 120w x 86h | 170w x 120h |
+| YouTube Video Block Thumbnail | 216w x 90h | 300w x 120h |
+| News Article Shortcut Thumbnail | 80w x 80h | 80w x 80h |
