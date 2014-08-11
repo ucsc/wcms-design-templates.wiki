@@ -25,3 +25,4 @@ Implemented  | Change background color in content & image areas | All    | Jim &
 Implemented  | Image caption text color change from blue to grey | All  | Rob | Blue made captions look like links
 Implemented  | Breadcrumbs now using slashes instead of arrows  | All  | Rob | Improper use of arrow symbol
 Implemented  | Left nav sub-items now show with bullets | All | Rob | Allowing for a more condensed list that is still readable.
+Implemented  | Left nav grey separator line between sub-items removed | All | Rob | Allowing for a more condensed list that is still readable.
