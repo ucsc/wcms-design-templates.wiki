@@ -26,4 +26,4 @@ Implemented  | Image caption text color change from blue to grey | All  | Rob | 
 Implemented  | Breadcrumbs now using slashes instead of arrows  | All  | Rob | Improper use of arrow symbol
 Implemented  | Left nav sub-items now show with bullets | All | Rob | Allowing for a more condensed list that is still readable.
 Implemented  | Left nav grey separator line between sub-items removed | All | Rob | Allowing for a more condensed list that is still readable.
-Implemented  | "See Also" link format switched from 2 column horizontal to 1 column vertical bullets | Where applicable | Rob | 2 column format looks awkward and takes a minute to comprehend. This change makes them easy to read and improves layout.
+Implemented  | "See Also" link format switched from 2 column horizontal to 1 column vertical bullets | Where applicable | Rob | This change makes See Also easier to read and improves layout.
