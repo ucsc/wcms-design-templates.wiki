@@ -15,6 +15,7 @@ Implemented | Change background color in content and image areas | All | Jim & L
 Implemented | Change standard link text color to darker blue | All  | Rob | Increased legibility for accessibility.
 Implemented | Footer link font size | All  | Rob | Font size increased from 12 to 16 for accessibility
 Implemented | Footer link font style | All  | Rob | Font style changed from all caps to Title case for accessibility.
+Implemented | Removed footer area vertical bar after address | All | Rob | The HTML "container" holding the address is no longer a fixed width. Needed for responsive.
 Implemented | Image caption text color change from blue to grey | All  | Rob | Blue made the captions look like links.
 Implemented | Breadcrumbs now using slashes instead of arrows  | All  | Rob | Improper use of arrow symbol.
 Implemented | Left nav sub-items now show with bullets | All | Rob | More condensed list that is still readable.
