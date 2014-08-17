@@ -21,3 +21,4 @@ Implemented | Breadcrumbs now using slashes instead of arrows  | All  | Rob | Im
 Implemented | Left nav sub-items now show with bullets | All | Rob | More condensed list that is still readable.
 Implemented | Left nav grey separator line between sub-items removed | All | Rob | More condensed list that is still readable.
 Implemented | Change "See Also" link format from 2 column horizontal to 1 column vertical | Where applicable | Rob | Makes See Also easier to read and improves layout.
+Implemented | Change table header row default vertical alignment to bottom | All | Rob | It is more natural and legible to have the headers aligned to the bottom (they visually associate with their content better). 
