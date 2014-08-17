@@ -4,9 +4,10 @@ Noting design changes (accepted or not) to collect the reasoning behind the deci
 
 Status            | Description                            | Applies to Pages | Approved By | Notes
 ------------------|----------------------------------------|------------------|-------------|-------
-In Review   | Change color of Top Nav text | All | n/a | Final color TBD
-In Review   | Remove background color from Top Nav | All | n/a | Confirm decision
-In Review   | Change billboard image references from boxes to dots | Home | n/a | Includes change to blue when highlighted
+In Review | Change color of Top Nav text | All | n/a | Final color TBD
+In Review | Remove background color from Top Nav | All | n/a | Confirm decision
+In Review | Change Top Nav hover color | All | Rob | Blue color is now inline with campus colors, standard across all links
+In Review | Change billboard image references from boxes to dots | Home | n/a | Includes change to blue when highlighted
 Implemented | Remove "more" links from home page block headlines | Home | Rob | Complicated smaller screen sizes and interrupted document flow.
 Implemented | Remove "Enjoy the View" region | All | Jim & Lisa | n/a		
 Implemented | Expand width of main content region | All | Jim & Lisa | Final width TBD
