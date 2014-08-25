@@ -13,6 +13,7 @@ Implemented | Remove "more" links from home page block headlines | Home | Rob | 
 Implemented | Remove "Enjoy the View" region | All | Jim & Lisa | n/a		
 Implemented | Expand width of main content region | All | Jim & Lisa | Final width TBD
 Implemented | Increase text contrast (accessibility) | All | Jim & Lisa | Final colors TBD
+Temporary | Change bottom row block header text color from 2 tone blue to 2 tone brown | Home pages | Rob | Temporary change for accessibility. C&M to review color palette. 
 Implemented | Change background color in content and image areas | All | Jim & Lisa | Increase contrast between text and background. 
 Implemented | Change standard link text color to darker blue | All  | Rob | Increased legibility for accessibility.
 Implemented | Footer link font size | All  | Rob | Font size increased from 12 to 16 for accessibility
