@@ -4,7 +4,7 @@ Noting design changes (accepted or not) to collect the reasoning behind the deci
 
 Status            | Description                            | Applies to Pages | Approved By | Notes
 ------------------|----------------------------------------|------------------|-------------|-------
-In Review | Change color of Top Nav text | All | n/a | Final color TBD
+Temporary | Change color of Top Nav text and remove bold | All | n/a | Final color TBD
 In Review | Remove background color from Top Nav | All | n/a | Confirm decision
 In Review | Change Top Nav hover color | All | Rob | Blue color is now inline with campus colors, standard across all links
 Implemented | Increase billboard size on page | Home Pages | Rob | Aspect ratio remains the same
