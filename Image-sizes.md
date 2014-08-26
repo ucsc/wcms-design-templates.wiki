@@ -1,7 +1,8 @@
 Image Type | Current Size | New Size
 -----------|--------------|--------------
 | Home Page Billboard | 780w x 250h | 1024w x 320h |
-| Administrative Home Page | 568w x 246h | 712w x 308h |
+| Simple Home Page | 568w x 246h | 712w x 308h |
+| Simple Right Column | 160w | not to exceed 310w |
 | Banner Image (two-column) | 550w x 250h | 740w x 300h |
 | Banner Image (one-column) | 780w | 1054w |
 | Home Page News Article Thumbnail | 80w x 80h | 80w x 80h |
