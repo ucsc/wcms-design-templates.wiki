@@ -43,7 +43,15 @@
   - [x] Campus Left Column
   - [x] Campus Right Column (960 Right Column Page replaces with updated HTML)
   - [x] Campus Single Column
+- [x] Campus News Templates:
+  - Notes:
+    - [x] Created `department title` block.
+    - [x] Assigned `search`, `main nav`, and `title` regions at the template level.
 - Department/Division Templates:
+  - [ ] PHP Class Schedule
+  - [ ] PHP Course Content
+  - [ ] PHP Left Column
+  - [ ] PHP Single Column
 
 ## 6. Update formats
 
