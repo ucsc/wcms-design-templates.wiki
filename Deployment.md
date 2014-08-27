@@ -19,7 +19,7 @@
 - blocks/features:
 	- [x] billboards (text)
 	- [x] fancybox (text)
-	- feature-template (text)
+	- [x] feature-instructions (text)
 - blocks:
 	- uniform-campus-head (text)
 	- uniform-home-page-head (xhtml, w/chooser dd)
