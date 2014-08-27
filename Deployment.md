@@ -17,9 +17,9 @@
 ## 3. Create new blocks in _library/global.
 
 - blocks/features:
-	- billboards (xhtml)
-	- fancybox (xhtml)
-	- feature-template (xhtml)
+	- [x] billboards (text)
+	- [x] fancybox (text)
+	- feature-template (text)
 - blocks:
 	- uniform-campus-head (text)
 	- uniform-home-page-head (xhtml, w/chooser dd)
