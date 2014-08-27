@@ -35,7 +35,7 @@
 	- [x] region-reset
 	- [x] region-block-chooser
 
-## 5. Update all templates and Region Assignments.
+## 5. Update templates and region assignments.
 
 - [ ] Campus Home Templates:
 - [ ] Department/Division Templates:
