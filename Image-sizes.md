@@ -13,3 +13,5 @@ Image Type | Current Size | New Size
 | Gallery Page Thumbnail | 120w x 86h | 170w x 120h |
 | YouTube Video Block Thumbnail | 216w x 90h | 300w x 120h |
 | News Article Shortcut Thumbnail | 80w x 80h | 80w x 80h |
+| Left Column Portrait | 76w x 99h | 120w x 154h |
+| Left Column Landscape | 180w | 250w |
