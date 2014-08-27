@@ -1,5 +1,3 @@
-# Follow this process to deploy the new templates to the WCMS
-
 ## 1. Add/update Data Definitions:
 
 - [x] Add  _library/Global/script-and-style-chooser
