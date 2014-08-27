@@ -29,7 +29,7 @@
 
 ## 4. Create new global formats.
 
-In `_library/global/formats/, create:
+In `_library/global/formats/`, create:
 
 - [ ] billboards
 - [ ] breadcrumbs -> Breadcrumbs.xsl
