@@ -37,8 +37,11 @@
 
 ## 5. Update templates and region assignments.
 
-- [ ] Campus Home Templates:
-- [ ] Department/Division Templates:
+- Campus Home Templates:
+  - [x] Campus Home
+  - [x] Campus Landing
+  - [x] Campus Left Column
+- Department/Division Templates:
 
 ## 6. Update formats
 
