@@ -21,11 +21,11 @@
 	- [x] fancybox (text)
 	- [x] feature-instructions (text)
 - blocks:
-	- uniform-campus-head (text)
-	- uniform-home-page-head (xhtml, w/chooser dd)
-		- Choose billboards and fancybox
-	- uniform-gallery-page-head (xhtml, w/chooser dd)
-		- Choose fancybox
+	- [x] uniform-campus-head (text)
+	- [x] uniform-home-page-head (xhtml, w/chooser dd)
+		- [x] Choose billboards and fancybox
+	- [x] uniform-gallery-page-head (xhtml, w/chooser dd)
+		- [x] Choose fancybox
 
 ## 4. Create new formats in _library/global/formats.
 
