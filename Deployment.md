@@ -61,9 +61,14 @@
   - [x] Division Home (rename to `Division Home Page`)
   - [x] News Article (rename to `News Article Page`)
 
-## 6. Update formats
+## 6. Update logo blocks
+ - [x] _library/campus-home/blocks/xhtml/common/campus-home-logo
+ - [x] _library/dept-division/blocks/xhtml/common/header-logo
 
-## 7. Sites
+## 7. Update formats
+
+
+## Sites
 
 - News
 	+ Create `department-title` block.
