@@ -27,12 +27,14 @@
 	- [x] uniform-gallery-page-head (xhtml, w/chooser dd)
 		- [x] Choose fancybox
 
-## 4. Create new formats in _library/global/formats.
+## 4. Create new global formats.
 
-- billboards
-- breadcrumbs -> Breadcrumbs.xsl
-- local-html-head
-- region-block-chooser
+In `_library/global/formats/, create:
+
+- [ ] billboards
+- [ ] breadcrumbs -> Breadcrumbs.xsl
+- [ ] local-html-head
+- [ ] region-block-chooser
 
 ## 5. Update all templates and Region Assignments
 
