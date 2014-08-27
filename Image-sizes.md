@@ -15,3 +15,4 @@ Image Type | Current Size | New Size
 | News Article Shortcut Thumbnail | 80w x 80h | 80w x 80h |
 | Left Column Portrait | 76w x 99h | 120w x 154h |
 | Left Column Landscape | 180w | 250w |
+| Campus Landing Thumb | 129w x 129h | 184w x 184h |
