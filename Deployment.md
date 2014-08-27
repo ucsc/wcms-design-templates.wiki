@@ -10,9 +10,9 @@
 
 ## 2. Add static files to the static site. 
 
-- Run `gulp build` inside the repo.
-- Upload ./static/_responsive.zip to the static site and publish it.
--  Be sure to upload the zip *inside* the _responsive folder.
+- [x] Run `gulp build` inside the repo.
+- [x] Upload ./static/_responsive.zip to `site://static/_responsive` and publish it.
+- [x] Be sure to upload the zip *inside* the _responsive folder.
 
 ## 3. Create new blocks in _library/global.
 
