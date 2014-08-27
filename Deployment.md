@@ -1,18 +1,18 @@
 # Follow this process to deploy the new templates to the WCMS
 
-## 1. Add static files to the static site. 
+## 1. Add/update Data Definitions:
+
+- [x] Add  _library/Global/script-and-style-chooser
+- [x] Update the billboard `<group>` in
+	- _library/Data Definitions/Campus Home Environment/home-page
+	- _library/Data Definitions/Department or Division/Department or Division Home
+- [ ] Remove background image chooser from home environment Data Definitions 
+
+## 2. Add static files to the static site. 
 
 - Run `gulp build` inside the repo.
 - Upload ./static/_responsive.zip to the static site and publish it.
 -  Be sure to upload the zip *inside* the _responsive folder.
-
-## 2. Add/update Data Definitions:
-
-- Add  _library/Global/script-and-style-chooser
-- Update the billboard `<group>` in
-	- _library/Data Definitions/Campus Home Environment/home-page
-	- _library/Data Definitions/Department or Division/Department or Division Home
-- [ ] Remove background image chooser from home environment Data Definitions 
 
 ## 3. Create new blocks in _library/global.
 
