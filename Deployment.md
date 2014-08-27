@@ -41,8 +41,8 @@
   - [x] Campus Home
   - [x] Campus Landing
   - [x] Campus Left Column
-  - [ ] Campus Right Column
-  - [ ] Campus Single Column
+  - [x] Campus Right Column (960 Right Column Page replaces with updated HTML)
+  - [x] Campus Single Column
 - Department/Division Templates:
 
 ## 6. Update formats
