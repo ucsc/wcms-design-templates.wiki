@@ -37,17 +37,19 @@
 
 ## 5. Update templates and region assignments.
 
-- Campus Home Templates:
+1. Campus Home Templates:
   - [x] Campus Home
   - [x] Campus Landing
   - [x] Campus Left Column
   - [x] Campus Right Column (960 Right Column Page replaces with updated HTML)
   - [x] Campus Single Column
-- [x] Campus News Templates:
+
+2. Campus News Templates:
   - Notes:
     - [x] Created `department title` block.
     - [x] Assigned `search`, `main nav`, and `title` regions at the template level.
-- Department/Division Templates:
+
+3. Department/Division Templates:
   - [x] PHP Class Schedule (rename to `Department PHP Class Schedule Left Column Page`)
   - [x] PHP Course Content (rename to `Department PHP Course Left Column Page`)
   - [x] PHP Left Column (rename to `Department PHP Left Column Page`)
