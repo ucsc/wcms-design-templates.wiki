@@ -12,7 +12,7 @@
 - Update the billboard `<group>` in
 	- _library/Data Definitions/Campus Home Environment/home-page
 	- _library/Data Definitions/Department or Division/Department or Division Home
-- [] Remove background image chooser from home environment Data Definitions 
+- [ ] Remove background image chooser from home environment Data Definitions 
 
 ## 3. Create new blocks in _library/global.
 
