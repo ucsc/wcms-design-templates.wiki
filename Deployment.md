@@ -48,10 +48,16 @@
     - [x] Created `department title` block.
     - [x] Assigned `search`, `main nav`, and `title` regions at the template level.
 - Department/Division Templates:
-  - [ ] PHP Class Schedule
-  - [ ] PHP Course Content
-  - [ ] PHP Left Column
-  - [ ] PHP Single Column
+  - [x] PHP Class Schedule (rename to `Department PHP Class Schedule Left Column Page`)
+  - [x] PHP Course Content (rename to `Department PHP Course Left Column Page`)
+  - [x] PHP Left Column (rename to `Department PHP Left Column Page`)
+  - [x] PHP Single Column (rename to `Department PHP Single Column Page`)
+  - [x] Single Column (rename to `Department Single Column Page`)
+  - [x] Left Column (rename to `Department Left Column Page`)
+  - [x] Simple Home Page (rename to `Department Right Column Page`)
+  - [x] Department Home (rename to `Department Home Page`)
+  - [x] Division Home (rename to `Division Home Page`)
+  - [x] News Article (rename to `News Article Page`)
 
 ## 6. Update formats
 
