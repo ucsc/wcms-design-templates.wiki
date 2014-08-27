@@ -30,10 +30,10 @@
 ## 4. Create new global formats.
 
 - _library/global/formats:
-	- [ ] billboards
-	- [ ] breadcrumbs -> Breadcrumbs.xsl
-	- [ ] local-html-head
-	- [ ] region-block-chooser
+	- [x] billboards
+	- [x] breadcrumbs -> Breadcrumbs.xsl
+	- [x] region-reset
+	- [x] region-block-chooser
 
 ## 5. Update all templates and Region Assignments
 
