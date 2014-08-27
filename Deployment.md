@@ -4,6 +4,8 @@
 - [x] Update the billboard `<group>` in
 	- _library/Data Definitions/Campus Home Environment/home-page
 	- _library/Data Definitions/Department or Division/Department or Division Home
+- [x] Update title `<group>` in
+        - _library/Data Definitions/Campus Home Environment/landing-page
 - [ ] Remove background image chooser from home environment Data Definitions 
 
 ## 2. Add static files to the static site. 
