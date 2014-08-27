@@ -29,12 +29,11 @@
 
 ## 4. Create new global formats.
 
-In `_library/global/formats/`, create:
-
-- [ ] billboards
-- [ ] breadcrumbs -> Breadcrumbs.xsl
-- [ ] local-html-head
-- [ ] region-block-chooser
+- _library/global/formats:
+        - [ ] billboards
+        - [ ] breadcrumbs -> Breadcrumbs.xsl
+        - [ ] local-html-head
+        - [ ] region-block-chooser
 
 ## 5. Update all templates and Region Assignments
 
