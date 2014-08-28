@@ -75,7 +75,10 @@ End of day 1.
 
 ****
 
-## 8. Check special configuration stuff
+## 8. Global Search and Replace
+ - [ ] Change Fancybox references across all blocks on all sites.
+
+## 9. Check special configuration stuff
  - [ ] Campus home feature pages
 
 ## Sites
