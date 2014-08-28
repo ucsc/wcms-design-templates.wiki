@@ -66,7 +66,11 @@
  - [x] _library/dept-division/blocks/xhtml/common/header-logo
 
 ## 7. Update formats
+ - [x] Campus Home and news formats
+ - [x] Dept-Division formats
 
+## 8. Check special configuration stuff
+ - [ ] Campus home feature pages
 
 ## Sites
 
