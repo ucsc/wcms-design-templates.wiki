@@ -16,7 +16,9 @@ This region should contain assets for this particular page-type. For instance, i
 
 This region is for assigning assets at the page-level. Perhaps this *particular page* needs some custom code in the `<head>`. You can assign a code block to this region and it will load inside of the HTML head. Use this region sparingly and conservatively.  
 
-Note: Home page billboards and pop-up photo galleries are considered "features". I made it so we only add features to a page when they are necessary, rather than load all features on every page of every site.
+****
+
+**Note:** Home page billboards and pop-up photo galleries are considered "features". I made it so we only add features to a page when they are necessary, rather than load all features on every page of every site.
 
 To accomplish this, I have made these changes:
 
