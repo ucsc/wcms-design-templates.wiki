@@ -76,22 +76,29 @@ End of day 1.
 ****
 
 ## 8. Global Search and Replace
- - [ ] Change Fancybox references across all blocks on all sites.
+ - [x] Change Fancybox references across all blocks on all sites.
 
 ## 9. Check special configuration stuff
  - [ ] Campus home feature pages
 
+## Prior to finish (do very last, could affect live sites)
+
+Since these files affect the live pages, these modifications should be made last. 
+
+ - [ ] Modify lone PHP include file on server.
+ - [ ] Modify soc.css and catalog.css
+
+
+
 ## Sites
 
 - News
-	+ Create `department-title` block.
-	+ Create search block.
-	+ Assign main-nav, search, top-links regions
+ - [x] Create `department-title` block.
+ - [x] Create search block.
+ - [x] Assign main-nav, search, top-links regions
 
-## Misc.
-
-- www: 
-	- Features area, remove all but one of `article-list-by-page-metadata` and move it to `_library/campus-home/formats/features-article-list`. 
-	- Add `image-right` to the archive-list ul. Reassign these regions on the features pages.
-	- REMOVE `Right Column Page` template #notused
-	- Rename 960 Right Column to just Right Column Page
+- WWW: 
+- [ ] Features area, remove all but one of `article-list-by-page-metadata` and move it to `_library/campus-home/formats/features-article-list`. 
+	- [ ] Add `image-right` to the archive-list ul. Reassign these regions on the features pages.
+	- [x] REMOVE `Right Column Page` template #notused
+	- [x] Rename 960 Right Column to just Right Column Page
