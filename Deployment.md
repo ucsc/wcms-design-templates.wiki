@@ -69,6 +69,12 @@
  - [x] Campus Home and news formats
  - [x] Dept-Division formats
 
+****
+
+End of day 1.
+
+****
+
 ## 8. Check special configuration stuff
  - [ ] Campus home feature pages
 
