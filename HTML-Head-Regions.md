@@ -16,4 +16,4 @@ This region should contain assets for this particular page-type. For instance, i
 
 This region is for assigning assets at the page-level. Perhaps this *particular page* needs some custom code in the `<head>`. You can assign a code block to this region and it will load inside of the HTML head. Use this region sparingly and conservatively.  
 
-[1]: This
+[^1]: This
