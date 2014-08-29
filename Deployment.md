@@ -85,7 +85,7 @@ End of day 1.
 
 Since these files affect the live pages, these modifications should be made last. 
 
- - [ ] Modify lone PHP include file on server.
+ - [ ] Modify one PHP include file on server.
  - [ ] Modify soc.css and catalog.css
 
 
