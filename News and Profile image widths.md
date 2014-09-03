@@ -12,7 +12,7 @@ A new setting has been added to the image file lead an secondary image choosers:
 
 This setting allows the user to choose the *relative* width to display the image at. The relative widths are as follows:
 
-Setting | Display Size | Recommended Image Width
+Setting | Display Width | Recommended Image Width
 -----------|--------------|--------------
 | Small | 33% | 250px |
 | Medium | 43% | 320px |
