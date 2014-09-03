@@ -6,7 +6,7 @@ In the following data definitions:
 - `Department or Division/News Article`
 - `Department or Division/Featured Profile`
 
-A new setting has been added to the image file lead an secondary image choosers:
+A new setting has been added to the *lead image* and *secondary image* choosers:
 
 ![Layout-width chooser](https://dl.dropboxusercontent.com/s/6hq7a2r66vn3gzd/2014-09-03%20at%204.15%20PM.png)
 
