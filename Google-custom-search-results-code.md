@@ -1,8 +1,8 @@
 Google has changed the code used to embed search results on pages. Recently created Custom Search Engines (CSE) need to use the new embed code.
 
 Examples:
-- Old code: http://news.ucsc.edu/search/?cx=011478904981149628265%3Aevins_rrh0e&cof=FORID%3A10&ie=UTF-8&q=blumenthal&x=0&y=0
-- New code: http://news.ucsc.edu/search/cse-new.html?cx=011478904981149628265%3Aevins_rrh0e&cof=FORID%3A10&ie=UTF-8&q=blumenthal&x=0&y=0
+- [Old code](http://news.ucsc.edu/search/?cx=011478904981149628265%3Aevins_rrh0e&cof=FORID%3A10&ie=UTF-8&q=blumenthal&x=0&y=0)
+- [New code](http://news.ucsc.edu/search/cse-new.html?cx=011478904981149628265%3Aevins_rrh0e&cof=FORID%3A10&ie=UTF-8&q=blumenthal&x=0&y=0)
 
 To update search pages in Cascade, use the code below (replace the `cx` variable with the ID for your site):
 
