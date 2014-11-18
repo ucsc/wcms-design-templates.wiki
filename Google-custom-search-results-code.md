@@ -1,7 +1,6 @@
 - Google has changed the code used to embed search results on pages.
 - Newer Custom Search Engines (CSE) need to use the new embed code.
-- Google no longer allows new CSEs to use `<iframe>` to show results.
-- News CSEs are blocked from using iframes because the [X-Frame-Options http header][moz] is set to `SAMEORIGIN`.
+- New CSEs are blocked from using the old code by the [X-Frame-Options http header][moz], which is set to `SAMEORIGIN`, a flag that tells the browser not to render the iframe.
 
 Examples:
 - [Old code][old] still works for old CSEs
