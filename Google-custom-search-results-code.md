@@ -2,7 +2,7 @@ Google has changed the code used to embed search results on pages. Recently crea
 
 To update search pages in Cascade, use the code below (replace the `cx` variable with the ID for your site):
 
-````
+````javascript
 <div>&#160;<!--#START-CODE
 
 <script>
