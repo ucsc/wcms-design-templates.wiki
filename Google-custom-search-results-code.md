@@ -1,7 +1,7 @@
 - Google has changed the code used to embed search results on pages.
 - Newer Custom Search Engines (CSE) need to use the new embed code.
 - Google no longer allows new CSEs to use `<iframe>` to show results.
-- Google blocks iframe rendering with the [X-Frame-Options http header set to SAMEORIGIN](https://developer.mozilla.org/en-US/docs/Web/HTTP/X-Frame-Options).
+- News CSEs are blocked from using iframes because the [X-Frame-Options http header][moz] is set to `SAMEORIGIN`.
 
 Examples:
 - [Old code][old] still works for old CSEs
@@ -36,6 +36,6 @@ To update search pages in Cascade, use the code below (replace the `cx` variable
 2. Rather than an iframe, this code prints the results with Javascript.
 3. This means the results are now affected by the rules in **our stylesheet**.
 
-
+[moz]: https://developer.mozilla.org/en-US/docs/Web/HTTP/X-Frame-Options
 [old]: http://news.ucsc.edu/search/?cx=011478904981149628265%3Aevins_rrh0e&cof=FORID%3A10&ie=UTF-8&q=blumenthal&x=0&y=0
 [new]: http://news.ucsc.edu/search/cse-new.html?cx=011478904981149628265%3Aevins_rrh0e&cof=FORID%3A10&ie=UTF-8&q=blumenthal&x=0&y=0
