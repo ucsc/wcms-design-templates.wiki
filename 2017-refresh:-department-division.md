@@ -12,7 +12,7 @@ Goes from:
 <div class="site-header" role="banner">
 
   <div class="row page-top">
-    <system-region name="UNIFORM CAMPUS HOME LINKS"/>
+    <system-region name="UNIFORM CAMPUS LINKS"/>
     <div class="search" role="search">
       <system-region name="SEARCH"/>
     </div>
@@ -20,7 +20,10 @@ Goes from:
 
   <div class="row names">
     <div class="campus-name">
-      <system-region name="UNIFORM CAMPUS HOME LOGO"/>
+      <system-region name="UNIFORM CAMPUS LOGO"/>
+    </div>
+    <div class="site-name">
+      <system-region name="DEPARTMENT NAME"/>
     </div>
   </div>
 
