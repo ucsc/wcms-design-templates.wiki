@@ -1,9 +1,9 @@
 ## 1. `page-top` region
-1. Inside `page-top` div, create a div with `page-top-right` a class.
-2. The home environment pages do not include a `page-top-left` div.
-3. Move `search` div and `UNIFORM CAMPUS HOME LINKS` region into `page-top-right` div.
-4. Inside `site-header`, create `main-header` div.
-5. Move `row names` div and `row main-navigation` div inside `main-header` div.
+1. Inside `.page-top`, create a new div: `.page-top-right`.
+2. The home environment pages do not include a `.page-top-left` div.
+3. Move `.search` and the `UNIFORM CAMPUS HOME LINKS` region into `.page-top-right`.
+4. Inside `.site-header`, create a new div: `.main-header`.
+5. Move the `row names` div and `row main-navigation` div inside `.main-header`.
 6. Add the mobile menu link `<a class="mobile-menu" href="#mainNav"></a>` beneath the `UNIFORM CAMPUS HOME LOGO` region.
 
 
