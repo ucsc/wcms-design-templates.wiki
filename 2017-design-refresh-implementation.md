@@ -1,0 +1,76 @@
+# Design Refresh 2017
+## Header region
+1. Move search region into header region area.
+2. Add divs and classes: `page-top-right` and `page-top-left`.
+3. Add logo code, and don’t include in home environment pages.
+
+Goes from:
+
+
+To:
+```
+        <div class="page-top">
+            <div class="row">
+
+              <div class="page-top-left">
+                <a class="campus-secondary" href="https://www.ucsc.edu/index.html" id="logo">UC Santa Cruz</a>
+              </div>
+
+              <div class="page-top-right">
+
+                <ul id="topNav">
+                  <li><a href="http://my.ucsc.edu" title="Go to the MyUCSC portal">MyUCSC</a></li>
+                  <li><a href="tools/people.html" title="Find People - UCSC People Search">People</a></li>
+                  <li><a href="tools/calendars.html" title="View UCSC events, academic, and administrative calendars">Calendars</a></li>
+                  <li><a href="tools/azindex.html" title="A to Z index of important links">A-Z Index</a></li>
+                </ul>
+
+                <div class="search" role="search">
+                  <!-- Google Custom Search -->
+                  <!-- end GCS -->
+                  <div>
+                    <form action="/search" id="cse-search-box">
+                      <input name="ie" type="hidden" value="UTF-8">
+                      <label class="hide" for="q">Search</label>
+                      <input class="query" id="q" name="q" type="text" value="Search UCSC">
+                      <input class="srchBtn" type="submit" value="Search">
+                    </form>
+                  </div>
+                </div>
+
+              </div>
+
+            </div>
+          </div>
+```
+
+- - - -
+
+## Site titles
+- [ ] Typographic adjustments need to be done on a site-by-site level.
+- [ ] Use Javascript to wrap `&` and `and` in spans on page load, rather than manual changes to WCMS.
+- [ ] Or add a format to each to search and wrap `span` tags around special characters.
+
+- - - -
+
+## Footer region
+1. Add divs and classes: `footer-right` and `footer-left`, and `sub-footer` into `.row` > `#footer`.
+2. Move regions into those areas.
+3. Check for where important classes are added. Make sure they aren’t in the blocks themselves.
+
+- - - -
+
+## Possible development
+1. A data definition block for social media links so we can standardize the look of those links using Font Awesome. Would require:
+	1. We create the block on site-by-site prior to implementation.
+	2. Site owners configure their blocks, then we would assign it during transition.
+2. Bundle javascript into single file and include on all pages.
+3. Data Definition for home page billboards changes
+
+- - - -
+
+## Out of scope
+* **Changes to search**. This sets us up to make changes to search, but combining all search results into a single page requires design and development of acted search results. It is out of scope for this project.
+* Add **Google Translate** to templates.
+
+#project #design #wcms 
