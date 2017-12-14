@@ -1,9 +1,11 @@
 1. December 14, 2017, 11:30am
 
 ## 1. `site-header` region
-1. Inside `page-top` div, Add divs with `page-top-left` and `page-top-right` classes.
+1. Inside `page-top` div, create divs with `page-top-left` and `page-top-right` classes.
 2. Add logo region into `page-top-left`. Don’t include in home environment pages.
 3. Move `search` div and `UNIFORM CAMPUS HOME LINKS` region into `page-top-right` div.
+4. Inside `site-header`, create `main-header` div.
+5. Move `row names` div and `row main-navigation` div inside `main-header` div.
 
 Goes from:
 ````html
@@ -44,38 +46,39 @@ Goes from:
 
 To:
 ````html
-<div class="page-top">
-  <div class="row">
+<div class="site-header" role="banner">
 
-    <div class="page-top-left">
-      <a class="campus-secondary" href="https://www.ucsc.edu/index.html" id="logo">UC Santa Cruz</a>
-    </div>
+  <div class="page-top">
+    <div class="row">
+      
+      <div class="page-top-left">
+        <system-region name="UNIFORM CAMPUS HOME LOGO"/>
+      </div>
 
-    <div class="page-top-right">
-
-      <ul id="topNav">
-        <li><a href="http://my.ucsc.edu" title="Go to the MyUCSC portal">MyUCSC</a></li>
-        <li><a href="tools/people.html" title="Find People - UCSC People Search">People</a></li>
-        <li><a href="tools/calendars.html" title="View UCSC events, academic, and administrative calendars">Calendars</a></li>
-        <li><a href="tools/azindex.html" title="A to Z index of important links">A-Z Index</a></li>
-      </ul>
-
-      <div class="search" role="search">
-        <div>
-          <!-- Google Custom Search -->
-          <form action="/search" id="cse-search-box">
-            <input name="ie" type="hidden" value="UTF-8">
-            <label class="hide" for="q">Search</label>
-            <input class="query" id="q" name="q" type="text" value="Search UCSC">
-            <input class="srchBtn" type="submit" value="Search">
-          </form>
-          <!-- end GCS -->
+      <div class="page-top-right">
+        <system-region name="UNIFORM CAMPUS HOME LINKS"/>     
+        <div class="search" role="search">
+          <system-region name="SEARCH"/>
         </div>
       </div>
 
+    </div>                   
+  </div>
+  
+  <div class="main-header">
+    
+    <div class="row names">
+      <div class="campus-name">
+        <system-region name="UNIFORM CAMPUS HOME LOGO"/>
+      </div>  
     </div>
 
+    <div class="row main-navigation" role="navigation">
+      <system-region name="MAIN NAV"/>
+    </div>
+    
   </div>
+
 </div>
 ````
 
