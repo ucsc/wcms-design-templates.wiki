@@ -1,10 +1,10 @@
 ## 1. `page-top` region
-1. Inside `page-top` div, create a divs with `page-top-left` and `page-top-right` classes.
-2. Move `search` div and `UNIFORM CAMPUS HOME LINKS` region into `page-top-right` div.
-4. Inside `site-header`, after `page-top`, create `main-header` div.
-5. Move `row names` div and `row main-navigation` div inside `main-header` div.
-6. Change `site-name` class to `secondary-name`.
-7. Add the mobile menu link `<a class="mobile-menu" href="#mainNav"></a>` beneath the `DEPARTMENT TITLE` region.
+1. Inside `page-top` div, create two divs: `.page-top-left` and `.page-top-right`.
+2. Move `.search` and the `UNIFORM CAMPUS HOME LINKS` region into `.page-top-right`.
+4. Inside `.site-header`, after `.page-top`, create another div: `.main-header`.
+5. Move the `row names` div and `row main-navigation` div inside `.main-header` div.
+6. Change the class of the `site-name` div to `secondary-name`.
+7. Add the mobile menu link HTML `<a class="mobile-menu" href="#mainNav"></a>` beneath the `DEPARTMENT TITLE` region.
 
 Goes from:
 ````html
