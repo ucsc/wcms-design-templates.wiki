@@ -1,9 +1,9 @@
 1. December 14, 2017, 11:30am
 
-## 1. Header region
-1. Move search region into header region area.
-2. Add divs and classes: `page-top-right` and `page-top-left`.
-3. Add logo code, and don’t include in home environment pages.
+## 1. `site-header` region
+1. Inside `page-top` div, Add divs with `page-top-left` and `page-top-right` classes.
+2. Add logo region into `page-top-left`. Don’t include in home environment pages.
+3. Move `search` div and `UNIFORM CAMPUS HOME LINKS` region into `page-top-right` div.
 
 Goes from:
 ````html
