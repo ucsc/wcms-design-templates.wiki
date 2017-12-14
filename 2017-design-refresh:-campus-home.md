@@ -1,5 +1,3 @@
-1. December 14, 2017, 11:30am
-
 ## 1. `page-top` region
 1. Inside `page-top` div, create a div with `page-top-right` a class.
 2. The home environment pages do not include a `page-top-left` div.
