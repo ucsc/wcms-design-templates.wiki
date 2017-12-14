@@ -1,3 +1,5 @@
+1. December 14, 2017, 11:30am
+
 ## 1. Header region
 1. Move search region into header region area.
 2. Add divs and classes: `page-top-right` and `page-top-left`.
