@@ -1,11 +1,13 @@
 1. December 14, 2017, 11:30am
 
-## 1. `site-header` region
-1. Inside `page-top` div, create divs with `page-top-left` and `page-top-right` classes.
-2. Add logo region into `page-top-left`. Don’t include in home environment pages.
+## 1. `page-top` region
+1. Inside `page-top` div, create a div with `page-top-right` a class.
+2. The home environment pages do not include a `page-top-left` div.
 3. Move `search` div and `UNIFORM CAMPUS HOME LINKS` region into `page-top-right` div.
 4. Inside `site-header`, create `main-header` div.
 5. Move `row names` div and `row main-navigation` div inside `main-header` div.
+6. Add the mobile menu link `<a class="mobile-menu" href="#mainNav"></a>` beneath the `UNIFORM CAMPUS HOME LOGO` region.
+
 
 Goes from:
 ````html
@@ -41,12 +43,6 @@ To:
   <div class="page-top">
     <div class="row">
       
-      <!-- Leave this region out of home environment -->
-      <div class="page-top-left">
-        <system-region name="UNIFORM CAMPUS HOME LOGO"/>
-      </div>
-      <!-- /Leave this region out of home environment -->
-
       <div class="page-top-right">
         <system-region name="UNIFORM CAMPUS HOME LINKS"/>     
         <div class="search" role="search">
@@ -62,6 +58,7 @@ To:
     <div class="row names">
       <div class="campus-name">
         <system-region name="UNIFORM CAMPUS HOME LOGO"/>
+        <a class="mobile-menu" href="#mainNav"></a>
       </div>  
     </div>
 
