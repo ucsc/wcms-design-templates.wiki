@@ -107,5 +107,3 @@ To:
 ## Out of scope
 * **Changes to search**. This sets us up to make changes to search, but combining all search results into a single page requires design and development of acted search results. It is out of scope for this project.
 * Add **Google Translate** to templates.
-
-#project #design #wcms 
