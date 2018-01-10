@@ -1,6 +1,6 @@
 Home page billboards get a few extra colors to choose from when selecting slide color themes.
 
-## _Library: Data Definitions: Campus Home Environment/home-page
+#### _Library: Data Definitions: Campus Home Environment/home-page
 
 ````xml
 
@@ -41,7 +41,7 @@ Home page billboards get a few extra colors to choose from when selecting slide 
 
 ````
 
-## Data Definition: Department or Division Home
+#### 2. _Library: Data Definitions: Department or Division/Department or Division Home
 
 ````xml
 
