@@ -1,4 +1,4 @@
-Home page billboards get a few extra colors to choose from when selecting slide color themes.
+Home page billboards get a few extra colors to choose from when selecting slide color themes. This change does not require changes to the format.
 
 ### 1. _Library: Data Definitions: Campus Home Environment/home-page
 
