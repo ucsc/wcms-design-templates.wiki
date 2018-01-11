@@ -92,7 +92,7 @@ to:
 
 ````
 
-In the `UNIFORM CAMPUS FOOTER` block (or server-side include), add:
+In the `campus-footer` block (or server-side include), add:
 
 ````html
 <img class="seal" alt="" src="_responsive/images/logos/seal.png">
