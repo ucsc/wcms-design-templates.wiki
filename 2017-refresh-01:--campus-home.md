@@ -62,9 +62,7 @@ to:
 ````
 
 
-## 2. Footer region
-
-Goes from:
+## 2. Footer region goes from:
 
 ````html
 <div class="row" id="footer">
