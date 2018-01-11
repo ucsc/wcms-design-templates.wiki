@@ -64,30 +64,38 @@ To:
 
 ## 2. Footer region
 
-1. Add divs and classes: `footer-right` and `footer-left`, and `sub-footer` into `.row` > `#footer`.
-2. Move regions into those areas.
-3. Check for where important classes are added. Make sure they aren’t in the blocks themselves.
-
 Goes from:
 
 ````html
 <div class="row" id="footer">
-    
-    <p class="links">
-      <a href="feedback/index.html">Feedback</a>
-    </p>
-    
-    <p class="address home">UC Santa Cruz, 1156 High Street, Santa Cruz, Ca 95064
-        <br/> &#169;2017 Regents of the University of California. All Rights Reserved.
-    </p>
-
-    <p class="social-media">
-      <a class="icon icon-twitter" href="http://twitter.com/ucsc">Twitter</a> 
-      <a class="icon icon-instagram" href="http://instagram.com/ucsc">Instagram</a> 
-      <a class="icon icon-facebook" href="http://www.facebook.com/ucsantacruz">Facebook</a> 
-      <a class="icon icon-youtube" href="http://youtube.com/ucsantacruz">YouTube</a> 
-      <a class="icon icon-linkedin" href="http://www.linkedin.com/groups?home=&amp;gid=102708">LinkedIn</a>
-    </p>
-
+  <system-region name="FOOTER LINKS"/>
+  <system-region name="UNIFORM CAMPUS FOOTER"/>
 </div>
 ````
+
+to: 
+
+````html
+ <div id="footer">
+    <div class="footer-left">
+        <system-region name="UNIFORM CAMPUS FOOTER"/>
+    </div>
+    
+    <div class="footer-right">
+        <system-region name="FOOTER LINKS"/>
+    </div>
+</div>
+
+````
+
+In the `UNIFORM CAMPUS FOOTER` block (or server-side include), add:
+
+````html
+<img class="seal" alt="" src="_responsive/images/logos/seal.png">
+<div class="address home">
+  <div class="location">UC Santa Cruz, 1156 High Street, Santa Cruz, Ca 95064</div>
+  <div class="copyright">&#xA9;2017 Regents of the University of California. All Rights Reserved.</div>
+</div>
+````
+
+In the `FOOTER LINKS` region, script will assign `footer` block and format.
