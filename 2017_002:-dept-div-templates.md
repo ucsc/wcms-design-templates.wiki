@@ -68,27 +68,38 @@ to:
 ````
 
 
-## 2. Site titles
-- [ ] Typographic adjustments need to be done on a site-by-site level.
-- [ ] Use Javascript to wrap `&` and `and` in spans on page load, rather than manual changes to WCMS.
-- [ ] Or add a format to each to search and wrap `span` tags around special characters.
+## 2. Footer region goes from:
 
+````html
+<div class="row" id="footer">
+  <system-region name="FOOTER LINKS"/>
+  <system-region name="UNIFORM CAMPUS FOOTER"/>
+</div>
+````
 
-## 3. Footer region
-1. Add divs and classes: `footer-right` and `footer-left`, and `sub-footer` into `.row` > `#footer`.
-2. Move regions into those areas.
-3. Check for where important classes are added. Make sure they aren’t in the blocks themselves.
+to: 
 
-****
+````html
+ <div id="footer">
+    <div class="footer-left">
+        <system-region name="UNIFORM CAMPUS FOOTER"/>
+    </div>
+    
+    <div class="footer-right">
+        <system-region name="FOOTER LINKS"/>
+    </div>
+</div>
 
-### Possible development
-1. A data definition block for social media links so we can standardize the look of those links using Font Awesome. Would require:
-	1. We create the block on site-by-site prior to implementation.
-	2. Site owners configure their blocks, then we would assign it during transition.
-2. Bundle javascript into single file and include on all pages.
-3. Data Definition for home page billboards changes
+````
 
+In the `UNIFORM CAMPUS FOOTER` block (or server-side include), add:
 
-### Out of scope
-* **Changes to search**. This sets us up to make changes to search, but combining all search results into a single page requires design and development of acted search results. It is out of scope for this project.
-* Add **Google Translate** to templates.
+````html
+<img class="seal" alt="" src="_responsive/images/logos/seal.png">
+<div class="address home">
+  <div class="location">UC Santa Cruz, 1156 High Street, Santa Cruz, Ca 95064</div>
+  <div class="copyright">&#xA9;2017 Regents of the University of California. All Rights Reserved.</div>
+</div>
+````
+
+In the `FOOTER LINKS` region, script will assign `footer` block and format.
