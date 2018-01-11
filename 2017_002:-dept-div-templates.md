@@ -1,80 +1,70 @@
-## 1. `page-top` region
-1. Inside `page-top` div, create two divs: `.page-top-left` and `.page-top-right`.
-2. Move `.search` and the `UNIFORM CAMPUS HOME LINKS` region into `.page-top-right`.
-4. Inside `.site-header`, after `.page-top`, create another div: `.main-header`.
-5. Move the `row names` div and `row main-navigation` div inside `.main-header` div.
-6. Change the class of the `site-name` div to `secondary-name`.
-7. Add the mobile menu link HTML `<a class="mobile-menu" href="#mainNav"></a>` beneath the `DEPARTMENT TITLE` region.
+## 1. `site-header` area goes from:
 
-Goes from:
 ````html
 
 <div class="site-header" role="banner">
-
-  <div class="row page-top">
-    <system-region name="UNIFORM CAMPUS LINKS"/>
-    <div class="search" role="search">
-      <system-region name="SEARCH"/>
+    <div class="row page-top">
+        <system-region name="UNIFORM CAMPUS LINKS" />
+        <div class="search" role="search">
+            <system-region name="SEARCH" />
+        </div>
     </div>
-  </div>
-
-  <div class="row names">
-    <div class="campus-name">
-      <system-region name="UNIFORM CAMPUS LOGO"/>
+    <div class="row names">
+        <div class="campus-name">
+            <system-region name="UNIFORM CAMPUS LOGO" />
+        </div>
+        <div class="site-name">
+            <system-region name="DEPARTMENT NAME" />
+        </div>
     </div>
-    <div class="site-name">
-      <system-region name="DEPARTMENT NAME"/>
+    <div class="row main-navigation" role="navigation">
+        <system-region name="MAIN NAV" />
     </div>
-  </div>
-
-  <div class="row main-navigation" role="navigation">
-    <system-region name="MAIN NAV"/>
-  </div>
-
 </div>
 
 ````
 
 
-To:
+to:
+
 ````html
+
 
 <div class="site-header" role="banner">
 
-  <div class="page-top">
-    <div class="row">
+    <div class="page-top">
+      <div class="row">
 
-      <div class="page-top-left">
-        <system-region name="UNIFORM CAMPUS HOME LOGO"/>
+        <div class="page-top-left">
+          <system-region name="UNIFORM CAMPUS LOGO" />
+        </div>
+
+        <div class="page-top-right">
+          <system-region name="UNIFORM CAMPUS LINKS" />
+          <div class="search" role="search">
+            <system-region name="SEARCH" />
+          </div>
+        </div>
+
       </div>
-      
-      <div class="page-top-right">
-        <system-region name="UNIFORM CAMPUS HOME LINKS"/>     
-        <div class="search" role="search">
-          <system-region name="SEARCH"/>
+    </div>
+
+    <div class="main-header">
+
+      <div class="row names">
+        <div class="secondary-name">
+          <system-region name="DEPARTMENT NAME" />
+          <a class="mobile-menu" href="#mainNav"></a>
         </div>
       </div>
 
-    </div>                   
-  </div>
-  
-  <div class="main-header">
-    
-    <div class="row names">
-      <div class="secondary-name">
-        <system-region name="DEPARTMENT NAME"/>
-        <a class="mobile-menu" href="#mainNav"></a>
-      </div>  
-    </div>
+      <div class="row main-navigation" role="navigation">
+        <system-region name="MAIN NAV" />
+      </div>
 
-    <div class="row main-navigation" role="navigation">
-      <system-region name="MAIN NAV"/>
     </div>
-    
-  </div>
 
 </div>
-
 ````
 
 
