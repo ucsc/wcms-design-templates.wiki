@@ -96,4 +96,6 @@ In the `UNIFORM CAMPUS FOOTER` block (or server-side include), add:
 </div>
 ````
 
-In the `FOOTER LINKS` region, script will assign `footer` block and format.
+## 3. Assign the global format to the `FOOTER LINKS` region.
+
+In the `FOOTER LINKS` region, script will assign the `footer` block. 
