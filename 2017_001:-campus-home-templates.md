@@ -99,3 +99,5 @@ In the `UNIFORM CAMPUS FOOTER` block (or server-side include), add:
 ## 3. Assign the global format to the `FOOTER LINKS` region.
 
 In the `FOOTER LINKS` region, script will assign the `footer` block. 
+
+## 4. Assign the campus footer address block to the `UNIFORM CAMPUS FOOTER` region.
