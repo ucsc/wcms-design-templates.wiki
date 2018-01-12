@@ -1,6 +1,6 @@
 Create the `footer` format in `_Library/global/formats` and add this code:
 
-````velocity
+````html
 
 #set($socials = $_XPathTool.selectNodes($contentRoot, "social-link"))
 #set($customs = $_XPathTool.selectNodes($contentRoot, "custom-link"))
