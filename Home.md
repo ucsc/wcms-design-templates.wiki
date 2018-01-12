@@ -1,4 +1,4 @@
-This wiki has instructions for the 2014 mobile templates refresh and the 2017-18 design refresh.
+Changes and projects to update these templates.
 
 ## 2017-18 refresh
 
@@ -6,6 +6,9 @@ This wiki has instructions for the 2014 mobile templates refresh and the 2017-18
 2. [[2017_002: dept div templates]]
 3. [[2017_003: billboard data definition]]
 4. [[2017: Footer links format]]
+
+- 2017-August-08: FEATURE [[Update to the way last modified date works on WCMS pages]]
+- 2014-November-08: FIX [[Google custom search results code]]
 
 ## 2014 Mobile retrofit
 
@@ -18,3 +21,6 @@ This wiki has instructions for the 2014 mobile templates refresh and the 2017-18
 7. [[Mobile: Deleting Quickstart image]]
 8. [[Mobile: Changes to soc.css]]
 9. [[Mobile: Deployment]]
+10. [[Mobile: Post launch and site by site changes]]
+
+- 2014-July-02: FIX [[PHP Course Catalog javascript change]]
