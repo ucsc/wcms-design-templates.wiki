@@ -1,32 +1,5 @@
-## 1. `page-top` region goes from:
+## 1. `page-top` region changes to:
 
-````html
-
-<div class="site-header" role="banner">
-
-  <div class="row page-top">
-    <system-region name="UNIFORM CAMPUS HOME LINKS"/>
-    <div class="search" role="search">
-      <system-region name="SEARCH"/>
-    </div>
-  </div>
-
-  <div class="row names">
-    <div class="campus-name">
-      <system-region name="UNIFORM CAMPUS HOME LOGO"/>
-    </div>
-  </div>
-
-  <div class="row main-navigation" role="navigation">
-    <system-region name="MAIN NAV"/>
-  </div>
-
-</div>
-
-````
-
-
-to:
 ````html
 <div class="site-header" role="banner">
 
@@ -64,16 +37,7 @@ to:
 ````
 
 
-## 2. Footer region goes from:
-
-````html
-<div class="row" id="footer">
-  <system-region name="FOOTER LINKS"/>
-  <system-region name="UNIFORM CAMPUS FOOTER"/>
-</div>
-````
-
-to: 
+## 2. Footer region changes to:
 
 ````html
  <div id="footer">
