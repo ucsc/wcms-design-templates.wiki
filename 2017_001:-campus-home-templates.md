@@ -58,6 +58,8 @@ to:
     
   </div>
 
+  <system-region name="BREADCRUMBS"/>
+
 </div>
 ````
 
