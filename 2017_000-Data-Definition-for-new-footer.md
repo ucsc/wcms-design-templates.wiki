@@ -1,3 +1,5 @@
+This is the Data Definition for the new footer block:
+
 ````xml
 <system-data-structure>
 	<group identifier="social-link" label="Social media link" maximum-number="5" multiple="true">
