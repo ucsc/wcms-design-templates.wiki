@@ -6,6 +6,7 @@ Changes and projects to update these templates.
 2. [[2017_002: dept div templates]]
 3. [[2017_003: billboard data definition]]
 4. [[2017: Footer links format]]
+5. [[2017_000 Data Definition for new footer]]
 
 ## 2014 Mobile retrofit
 
