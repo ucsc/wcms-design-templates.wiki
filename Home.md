@@ -2,11 +2,11 @@ Changes and projects to update these templates.
 
 ## 2017-18 refresh
 
-1. [[2017_001: campus home templates]]
-2. [[2017_002: dept div templates]]
-3. [[2017_003: billboard data definition]]
-4. [[2017: Footer links format]]
-5. [[2017_000 Data Definition for new footer]]
+1. [[2017: footer block data definition]]
+2. [[2017: footer links format]]
+3. [[2017: campus home templates]]
+4. [[2017: dept div templates]]
+5. [[2017: billboard data definition]]
 
 ## 2014 Mobile retrofit
 
