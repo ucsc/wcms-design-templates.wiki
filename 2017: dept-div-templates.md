@@ -1,34 +1,6 @@
-## 1. `site-header` area goes from:
+## 1. `site-header` area changes to:
 
 ````html
-
-<div class="site-header" role="banner">
-    <div class="row page-top">
-        <system-region name="UNIFORM CAMPUS LINKS" />
-        <div class="search" role="search">
-            <system-region name="SEARCH" />
-        </div>
-    </div>
-    <div class="row names">
-        <div class="campus-name">
-            <system-region name="UNIFORM CAMPUS LOGO" />
-        </div>
-        <div class="site-name">
-            <system-region name="DEPARTMENT NAME" />
-        </div>
-    </div>
-    <div class="row main-navigation" role="navigation">
-        <system-region name="MAIN NAV" />
-    </div>
-</div>
-
-````
-
-
-to:
-
-````html
-
 
 <div class="site-header" role="banner">
 
@@ -63,21 +35,15 @@ to:
       </div>
 
     </div>
+    
+    <!-- Remove breadcrumbs region from home page templates -->
+    <system-region name="BREADCRUMBS"/>
 
 </div>
 ````
 
 
-## 2. Footer region goes from:
-
-````html
-<div class="row" id="footer">
-  <system-region name="FOOTER LINKS"/>
-  <system-region name="UNIFORM CAMPUS FOOTER"/>
-</div>
-````
-
-to: 
+## 2. Footer region changes to: 
 
 ````html
  <div id="footer">
@@ -92,7 +58,7 @@ to:
 
 ````
 
-In the `campus-footer` block (or server-side include), add:
+## 3. In the `campus-footer` block (or server-side include), add:
 
 ````html
 <img class="seal" alt="" src="_responsive/images/logos/seal.png">
@@ -102,6 +68,8 @@ In the `campus-footer` block (or server-side include), add:
 </div>
 ````
 
-## 3. Assign the global format to the `FOOTER LINKS` region.
+## 4. Assign the global format to the `FOOTER LINKS` region.
 
 In the `FOOTER LINKS` region, script will assign the `footer` block. 
+
+## 5. Assign the campus footer address block to the `UNIFORM CAMPUS FOOTER` region.
