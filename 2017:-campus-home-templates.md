@@ -30,7 +30,7 @@
     </div>
     
   </div>
-
+  <!-- Remove BREADCRUMBS region from home page templates -->
   <system-region name="BREADCRUMBS"/>
 
 </div>
