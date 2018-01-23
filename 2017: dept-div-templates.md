@@ -55,7 +55,6 @@
         <system-region name="FOOTER LINKS"/>
     </div>
 </div>
-
 ````
 
 ## 3. In the `campus-footer` block (or server-side include), add:
