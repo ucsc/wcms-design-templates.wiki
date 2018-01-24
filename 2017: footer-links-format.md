@@ -4,17 +4,20 @@ Create the `footer` format in `_Library/global/formats` and add this code:
 
 #set($socials = $_XPathTool.selectNodes($contentRoot, "social-link"))
 #set($customs = $_XPathTool.selectNodes($contentRoot, "custom-link"))
+## Set classes for Font Awesome icons based on social site
+#set($icons = {"Facebook":"fab fa-facebook-f", "Twitter":"fab fa-twitter", "YouTube":"fab fa-youtube", "LinkedIn":"fab fa-linkedin-in", "Instagram":"fab fa-instagram"})
 
-## $_PropertyTool.outputProperties($socials) 
+## $_PropertyTool.outputProperties($icons) 
 
+## Only output the social links div if there are links
 #if ($socials.size() > 0)
 <div class="social-media">
     #foreach ($item in $socials)
         
         #set($url = $item.getChild("url").value)
         #set($site = $item.getChild("site").value)
-        
-        <a href="${url}"><i class="fa fa-${site}" aria-hidden="true"></i></a> 
+
+        <a href="${_EscapeTool.xml($url)}"><i class="${icons[$site]}"></i></a>
     #end
 </div>
 #end
