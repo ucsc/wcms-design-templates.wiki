@@ -1,4 +1,4 @@
-## 1. `page-top` region changes to:
+## 1. `site-header` region changes to:
 
 ````html
 <div class="site-header" role="banner">
