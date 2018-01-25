@@ -41,30 +41,29 @@
 ## 2. Footer region changes to:
 
 ````html
- <div id="footer">
-    <div class="footer-left">
-        <system-region name="UNIFORM CAMPUS FOOTER"/>
-    </div>
-    
-    <div class="footer-right">
-        <system-region name="FOOTER LINKS"/>
-    </div>
+<div class="main-footer">
+  <div class="row" id="footer">
+      <div class="footer-left">
+          <system-region name="UNIFORM CAMPUS FOOTER"/>
+      </div>
+      <div class="footer-right">
+          <system-region name="FOOTER LINKS"/>
+      </div>
+  </div>
+  <div class="sub-footer row">
+      <div class="legal">
+        <system-region name="UNIFORM DISCLAIMERS"/>
+        <system-region name="UNIFORM SERVER META"/>
+      </div>
+  </div>   
 </div>
 
-````
-
-In the `UNIFORM CAMPUS FOOTER` block (or server-side include), add:
-
-````html
-<img class="seal" alt="" src="_responsive/images/logos/seal.png">
-<div class="address home">
-  <div class="location">UC Santa Cruz, 1156 High Street, Santa Cruz, Ca 95064</div>
-  <div class="copyright">&#xA9;2017 Regents of the University of California. All Rights Reserved.</div>
-</div>
 ````
 
 ## 3. Assign the global format to the `FOOTER LINKS` region.
 
-In the `FOOTER LINKS` region, script will assign the `footer` block. 
+- In the `FOOTER LINKS` region, script will assign the `footer` block. 
 
 ## 4. Assign the campus footer address block to the `UNIFORM CAMPUS FOOTER` region.
+
+- `_library/global/blocks/campus-footer`
