@@ -1,4 +1,4 @@
-## 1. `site-header` area changes to:
+## 1. `site-header` HTML changes to:
 
 ````html
 
@@ -43,7 +43,7 @@
 ````
 
 
-## 2. Footer region changes to: 
+## 2. `footer` HTML changes to: 
 
 ````html
 <div class="main-footer">
@@ -71,4 +71,4 @@ In the `FOOTER LINKS` region, script will assign the `footer` block.
 ## 4. Assign the campus footer address block to the `UNIFORM CAMPUS FOOTER` region.
 
 - Should already be assigned for these templates.
-- If not, it is here: `_library/global/blocks/campus-footer`
+- If not, it is here: `_library/global/blocks/uniform-campus-footer`
