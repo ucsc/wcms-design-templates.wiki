@@ -66,4 +66,4 @@
 
 ## 4. Assign the campus footer address block to the `UNIFORM CAMPUS FOOTER` region.
 
-- `_library/global/blocks/campus-footer`
+- `_library/global/blocks/uniform-campus-footer`
