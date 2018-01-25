@@ -1,4 +1,4 @@
-## 1. `site-header` region changes to:
+## 1. `site-header` HTML changes to:
 
 ````html
 <div class="site-header" role="banner">
@@ -38,7 +38,7 @@
 ````
 
 
-## 2. Footer region changes to:
+## 2. `footer` HTML changes to:
 
 ````html
 <div class="main-footer">
