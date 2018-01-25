@@ -1,6 +1,6 @@
 Changes and projects to update these templates.
 
-## 2017-18 refresh implementation documents
+## 2017-18 refresh
 
 - [[1 footer block data definition]]
 - [[2 footer links format]]
