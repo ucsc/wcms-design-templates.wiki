@@ -1,6 +1,9 @@
 Home page billboards get a few extra colors to choose from when selecting slide color themes. This change does not require changes to the format.
 
-### 1. _Library: Data Definitions: Campus Home Environment/home-page
+In `_library`, change these Data Definitions:
+
+- Data Definitions:Campus Home Environment/home-page
+- Data Definitions:Department or Division/Department or Division Home
 
 ````xml
 
