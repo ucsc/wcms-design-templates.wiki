@@ -5,7 +5,18 @@ Create the `footer` format in `_Library/global/formats` and add this code:
 #set($socials = $_XPathTool.selectNodes($contentRoot, "social-link"))
 #set($customs = $_XPathTool.selectNodes($contentRoot, "custom-link"))
 ## Set classes for Font Awesome icons based on social site
-#set($icons = {"Facebook":"fab fa-facebook-f", "Twitter":"fab fa-twitter", "YouTube":"fab fa-youtube", "LinkedIn":"fab fa-linkedin-in", "Instagram":"fab fa-instagram"})
+#set($icons = {
+    "Facebook":"fab fa-facebook-f",
+    "Flickr":"fab fa-flickr",
+    "Instagram":"fab fa-instagram",
+    "LinkedIn":"fab fa-linkedin-in",
+    "Snapchat":"fab fa-snapchat-ghost",
+    "Soundcloud":"fab fa-soundcloud",
+    "Tumblr":"fab fa-tumblr",
+    "Twitter":"fab fa-twitter",
+    "Vimeo":"fab fa-vimeo-v",
+    "YouTube":"fab fa-youtube"
+})
 
 ## $_PropertyTool.outputProperties($icons) 
 
@@ -41,3 +52,4 @@ Create the `footer` format in `_Library/global/formats` and add this code:
 
 ````
 
+Finally, add `<script defer="true" src="https://use.fontawesome.com/releases/v5.0.6/js/all.js"></script>` to the `uniform-campus-html-head` block and `global-html-head.html` block in the `_library` and `static` sites, respectively.
