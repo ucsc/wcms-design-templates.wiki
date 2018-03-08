@@ -8,6 +8,7 @@ Changes and projects to update these templates.
 - [[4 XHTML-block-changes]]
 - [[5 campus home templates]]
 - [[6 dept div templates]]
+- [[7 header logo block]]
 
 ## 2014 Mobile retrofit
 
