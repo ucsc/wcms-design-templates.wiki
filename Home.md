@@ -10,6 +10,8 @@ Changes and projects to update these templates.
 - [[6 dept div templates]]
 - [[7 header logo block]]
 
+[[WCMS stage timing]]
+
 ## 2014 Mobile retrofit
 
 1. [[Mobile: Global Search and Replace]]
