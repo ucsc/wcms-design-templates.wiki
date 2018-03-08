@@ -25,9 +25,9 @@ There is no need to maintain two of sets of these blocks. They appear on every p
 - Replace content with this:
 
 ````html
-<img class="seal" alt="" src="_responsive/images/logos/seal.png">
+<img src="/render/file.act?path=site://static/_responsive/images/logos/uc-seal.svg" alt="University of California" width="84" height="84" class="seal" />
 <div class="address home">
-  <div class="location">UC Santa Cruz, 1156 High Street, Santa Cruz, Ca 95064</div>
-  <div class="copyright">&#169;<!--#config timefmt="%Y" --><!--#echo var="DATE_LOCAL" --> Regents of the University of California. All Rights Reserved.</div>
+<div class="location">UC Santa Cruz, 1156 High Street, Santa Cruz, Ca 95064</div>
+<div class="copyright">&#169;<!--#config timefmt="%Y" --><!--#echo var="DATE_LOCAL" --> Regents of the University of California. All Rights Reserved.</div>
 </div>
 ````
