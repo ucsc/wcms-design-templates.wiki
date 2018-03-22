@@ -9,6 +9,7 @@ Changes and projects to update these templates.
 - [[5 campus home templates]]
 - [[6 dept div templates]]
 - [[7 header logo block]]
+- [[8 update global-html-head HTML]]
 
 [[WCMS stage timing]]
 
