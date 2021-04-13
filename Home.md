@@ -1,4 +1,4 @@
-Changes and projects to update these templates.
+# Changes and projects to update these templates.
 
 ## 2017-18 refresh
 
