@@ -1,5 +1,9 @@
 # Changes and projects to update these templates.
 
+## 2021 Homepage Rebrand
+
+- Adding home-rebrand.css to static > css
+
 ## 2017-18 refresh
 
 - [[1 footer block data definition]]
