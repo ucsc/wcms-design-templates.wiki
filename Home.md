@@ -3,6 +3,7 @@
 ## 2021 Homepage Rebrand
 
 - [Adding home-rebrand.css to static > css](https://github.com/ucsc/wcms-design-templates/wiki/home-rebrand.css)
+- 
 
 ## 2017-18 refresh
 
