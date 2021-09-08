@@ -2,7 +2,7 @@ Modified code removing thumbnails from homepage news
 
 ```
 ## Get articles for an index block
-#set ($articlesLimit = 3)
+#set ($articlesLimit = 4)
 #set ($articles = $_XPathTool.selectNodes($contentRoot,"//system-page[not(contains(path,'_internal'))][not(@current)][not(system-data-structure/page-type = 'Category Index')][dynamic-metadata[starts-with(name,'category-')]/value = ancestor::system-index-block/calling-page/system-page/dynamic-metadata[starts-with(name,'category-')]/value]"))
 
 #if (!$articles.isEmpty())
