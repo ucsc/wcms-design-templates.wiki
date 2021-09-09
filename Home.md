@@ -6,7 +6,7 @@
 - Changing billboard size 1080x623px
 - [XHTML Data Definition Block: thought provoking quote](https://github.com/ucsc/wcms-design-templates/wiki/XHTML-Data-Definition-Block:-thought-provoking-quote)
 - [Removing thumbnail images from University News Block](https://github.com/ucsc/wcms-design-templates/wiki/Removing-thumbnails-from-University-News-Block)
-- [UCSC in the news: Set limits to 3](https://github.com/ucsc/wcms-design-templates/wiki/UCSC-in-the-news:-Set-limits-to-3)
+- [UCSC in the news: Set limit to 3](https://github.com/ucsc/wcms-design-templates/wiki/UCSC-in-the-news:-Set-limits-to-3)
 
 ## 2017-18 refresh
 
