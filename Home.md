@@ -3,7 +3,7 @@
 ## 2021 Homepage Rebrand
 
 - [Adding 2021-rebrand.css to static > _responsive > css](https://github.com/ucsc/wcms-design-templates/wiki/home-rebrand.css)
-- Create 2021-rebrand block text to _library > campus-home > blocks > text
+- [Create 2021-rebrand block text to _library > campus-home > blocks > text](https://github.com/ucsc/wcms-design-templates/wiki/2021-rebrand-block)
 - Changing billboard size 1080x623px
 - [XHTML Data Definition Block: thought provoking quote](https://github.com/ucsc/wcms-design-templates/wiki/XHTML-Data-Definition-Block:-thought-provoking-quote)
 - [Removing thumbnail images from University News Block](https://github.com/ucsc/wcms-design-templates/wiki/Removing-thumbnails-from-University-News-Block)
