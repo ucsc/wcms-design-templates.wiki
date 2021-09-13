@@ -1,4 +1,4 @@
-Modified code removing thumbnails from homepage news
+Modified code removing thumbnails from homepage news and set limit to 4
 
 ```
 ## Get articles for an index block
