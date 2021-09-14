@@ -7,6 +7,7 @@
 - Changing billboard size 1080x623px
 - [Billboard format adjustment](https://github.com/ucsc/wcms-design-templates/wiki/Billboard-adjustment)
 - [XHTML Data Definition Block: thought provoking quote](https://github.com/ucsc/wcms-design-templates/wiki/XHTML-Data-Definition-Block:-thought-provoking-quote)
+- [True Originals to Game Changers](https://github.com/ucsc/wcms-design-templates/wiki/True-Originals-to-Game-Changers)
 - [Removing thumbnail images from University News Block](https://github.com/ucsc/wcms-design-templates/wiki/Removing-thumbnails-from-University-News-Block)
 - [UCSC in the news: Set limit to 3](https://github.com/ucsc/wcms-design-templates/wiki/UCSC-in-the-news:-Set-limits-to-3)
 - Apply 2021-rebrand block to campus-home > templates > Home Page, Landing Page, Left Navigation Page, Right Column Page, Single Column Page to Custom HTML HEAD region.
