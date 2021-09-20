@@ -1,4 +1,4 @@
-Updating Block code
+Update the block code
 
 ````html
 <div class="block factoid-block" id="know">
