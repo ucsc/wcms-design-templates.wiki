@@ -1,4 +1,4 @@
-```
+````vtl
 ## Get links for an In the News page
 #set ($links = $_XPathTool.selectNodes($contentRoot,"//system-index-block//system-folder/system-block[system-data-structure[promote = 'Yes']]"))
 
@@ -43,4 +43,4 @@ $_SortTool.sort($links)
 
 <p class="more"><a class="more-link" href="site://news/inthenews/index">More</a></p>
 </div>
-```
+````
