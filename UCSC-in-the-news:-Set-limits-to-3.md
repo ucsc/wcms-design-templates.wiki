@@ -1,4 +1,4 @@
-````vtl
+````vm
 ## Get links for an In the News page
 #set ($links = $_XPathTool.selectNodes($contentRoot,"//system-index-block//system-folder/system-block[system-data-structure[promote = 'Yes']]"))
 
