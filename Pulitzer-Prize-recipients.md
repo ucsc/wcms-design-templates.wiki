@@ -1,1 +1,1 @@
-- Link [UC Santa Cruz is home to 8 Pulitzer Prize recipients](https://news.ucsc.edu/awards/pulitzers/index.html)
+Link for third row, center column image: [UC Santa Cruz is home to 8 Pulitzer Prize recipients](https://news.ucsc.edu/awards/pulitzers/index.html)
