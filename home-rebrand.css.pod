@@ -1,4 +1,4 @@
-```
+```css
 /* @override http://static.ucsc.edu/css/2021-rebrand.css */
 /* = RESET STYLES */
 .www .ribbon {
