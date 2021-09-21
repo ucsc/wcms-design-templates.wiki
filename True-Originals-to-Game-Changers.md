@@ -1,4 +1,4 @@
-In `_Library > campus-home > formats > block-omnibus`
+In `_library > campus-home > formats > block-omnibus`
 
 On line 19 Change h3 header from True Originals to Game Changers
 
