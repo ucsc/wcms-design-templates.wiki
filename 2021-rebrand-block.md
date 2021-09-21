@@ -1,4 +1,4 @@
-## New text block in _library
+## New text block in `_library`
 
 ```html
 <!-- UCSC Home Rebrand -->
