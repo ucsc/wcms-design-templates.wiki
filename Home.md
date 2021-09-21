@@ -1,17 +1,17 @@
 # Changes and projects to update these templates.
 
-## 2021 Homepage Rebrand
+## 2021 Branding update on the campus homepage
 
-- [Adding 2021-rebrand.css to static > _responsive > css](https://github.com/ucsc/wcms-design-templates/wiki/home-rebrand.css)
-- [Create 2021-rebrand block text to _library > campus-home > blocks > text](https://github.com/ucsc/wcms-design-templates/wiki/2021-rebrand-block)
-- Changing billboard size 1080x623px
-- [Billboard format adjustment](https://github.com/ucsc/wcms-design-templates/wiki/Billboard-adjustment)
+- [Add `2021-rebrand.css` to `static > _responsive > css`](https://github.com/ucsc/wcms-design-templates/wiki/home-rebrand.css)
+- [Create 2021-rebrand text block to `_library > campus-home > blocks > text`](https://github.com/ucsc/wcms-design-templates/wiki/2021-rebrand-block)
+- Change billboard images to 1080px by 623px
+- [Adjust billboard format](https://github.com/ucsc/wcms-design-templates/wiki/Billboard-adjustment)
 - [XHTML Data Definition Block: thought provoking quote](https://github.com/ucsc/wcms-design-templates/wiki/XHTML-Data-Definition-Block:-thought-provoking-quote)
 - [Pulitzer Prize recipients](https://github.com/ucsc/wcms-design-templates/wiki/Pulitzer-Prize-recipients)
 - [True Originals to Game Changers](https://github.com/ucsc/wcms-design-templates/wiki/True-Originals-to-Game-Changers)
-- [Removing thumbnail images from University News Block](https://github.com/ucsc/wcms-design-templates/wiki/Removing-thumbnails-from-University-News-Block)
+- [Remove thumbnail images from University News block](https://github.com/ucsc/wcms-design-templates/wiki/Removing-thumbnails-from-University-News-Block)
 - [UCSC in the news: Set limit to 3](https://github.com/ucsc/wcms-design-templates/wiki/UCSC-in-the-news:-Set-limits-to-3)
-- Apply 2021-rebrand block to campus-home > templates > Home Page, Landing Page, Left Navigation Page, Right Column Page, Single Column Page to Custom HTML HEAD region.
+- Apply 2021-rebrand block to `Custom HTML HEAD` region in `campus-home > templates`.
 
 ## 2017-18 refresh
 
