@@ -8,7 +8,7 @@
 - [Adjust billboard format](https://github.com/ucsc/wcms-design-templates/wiki/Billboard-adjustment)
 - [XHTML Data Definition Block: thought provoking quote](https://github.com/ucsc/wcms-design-templates/wiki/XHTML-Data-Definition-Block:-thought-provoking-quote)
 - [Pulitzer Prize recipients](https://github.com/ucsc/wcms-design-templates/wiki/Pulitzer-Prize-recipients)
-- [True Originals to Game Changers](https://github.com/ucsc/wcms-design-templates/wiki/True-Originals-to-Game-Changers)
+- [Change 'True Originals' to 'Game Changers'](https://github.com/ucsc/wcms-design-templates/wiki/True-Originals-to-Game-Changers)
 - [Remove thumbnail images from University News block](https://github.com/ucsc/wcms-design-templates/wiki/Removing-thumbnails-from-University-News-Block)
 - [UCSC in the news: Set limit to 3](https://github.com/ucsc/wcms-design-templates/wiki/UCSC-in-the-news:-Set-limits-to-3)
 - Apply 2021-rebrand block to `Custom HTML HEAD` region in `campus-home > templates`.
