@@ -1,6 +1,4 @@
-# Changes and projects to update these templates.
-
-## 2021 Branding update on the campus homepage
+## 2021 Home page branding update
 
 - [Add `2021-rebrand.css` to `static > _responsive > css`](https://github.com/ucsc/wcms-design-templates/wiki/home-rebrand.css)
 - [Create 2021-rebrand text block to `_library > campus-home > blocks > text`](https://github.com/ucsc/wcms-design-templates/wiki/2021-rebrand-block)
