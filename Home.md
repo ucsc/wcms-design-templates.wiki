@@ -11,7 +11,7 @@
 - [UCSC in the news: Set limit to 3](https://github.com/ucsc/wcms-design-templates/wiki/UCSC-in-the-news:-Set-limits-to-3)
 - Apply 2021-rebrand block to `Custom HTML HEAD` region in `campus-home > templates`.
 
-## 2017-18 refresh
+## 2017-18 Beigelift
 
 - [[1 footer block data definition]]
 - [[2 footer links format]]
@@ -24,7 +24,7 @@
 
 [[WCMS stage timing]]
 
-## 2014 Mobile retrofit
+## 2014 Responsive update
 
 1. [[Mobile: Global Search and Replace]]
 2. [[Mobile: All Templates]]
