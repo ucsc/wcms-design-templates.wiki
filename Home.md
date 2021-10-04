@@ -36,9 +36,3 @@
 8. [[Mobile: Changes to soc.css]]
 9. [[Mobile: Deployment]]
 10. [[Mobile: Post launch and site by site changes]]
-
-## Changelog
-
-- 2017-Aug-08: FEATURE [[Update to the way last modified date works on WCMS pages]]
-- 2014-Nov-08: FIX [[Google custom search results code]]
-- 2014-Jul-02: FIX [[PHP Course Catalog javascript change]]
