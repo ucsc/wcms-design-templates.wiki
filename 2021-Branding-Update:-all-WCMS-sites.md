@@ -1,6 +1,6 @@
 ## 1. Update global HTML head include file
 
-In `static/_include/global-html-head.html`, replace all of the HTML code with:
+In `static/_include/global-html-head.html`, replace all of the HTML code with the code below, **then publish the file**.
 
 ````html
 <link rel="dns-prefetch" href="https://webassets.ucsc.edu"/>
