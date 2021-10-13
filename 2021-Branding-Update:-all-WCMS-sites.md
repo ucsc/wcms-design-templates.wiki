@@ -16,3 +16,15 @@ In `static/_include/global-html-head.html`, replace all of the HTML code with:
 <script async="async" src="https://webassets.ucsc.edu/js/main.js?t=20210315124600" type="text/javascript"></script>
 <script defer="true" src="https://use.fontawesome.com/releases/v5.0.6/js/all.js"></script>
 ````
+
+## 2. Update Fancybox and Billboard code blocks
+
+In `_library/global/blocks/features/fancybox`, replace the `[system-view:external]` code with:
+
+````html
+[system-view:external]
+<link href="//webassets.ucsc.edu/lib/fancybox/source/jquery.fancybox.css" rel="stylesheet" type="text/css"/>
+<script charset="utf-8" src="//webassets.ucsc.edu/lib/fancybox/source/jquery.fancybox.pack.js" type="text/javascript"></script>
+<script charset="utf-8" src="//webassets.ucsc.edu/js/fancybox.init.js" type="text/javascript"></script>
+[/system-view:external]
+```` 
