@@ -23,8 +23,8 @@ In `_library/global/blocks/features/fancybox`, replace the `[system-view:externa
 
 ````html
 [system-view:external]
-<link href="//webassets.ucsc.edu/lib/fancybox/source/jquery.fancybox.css" rel="stylesheet" type="text/css"/>
-<script charset="utf-8" src="//webassets.ucsc.edu/lib/fancybox/source/jquery.fancybox.pack.js" type="text/javascript"></script>
+<link href="//webassets.ucsc.edu/lib/fancybox/source/css/jquery.fancybox.css" rel="stylesheet" type="text/css"/>
+<script charset="utf-8" src="//webassets.ucsc.edu/lib/fancybox/source/js/jquery.fancybox.pack.js" type="text/javascript"></script>
 <script charset="utf-8" src="//webassets.ucsc.edu/js/fancybox.init.js" type="text/javascript"></script>
 [/system-view:external]
 ````
