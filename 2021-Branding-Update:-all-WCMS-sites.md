@@ -49,4 +49,4 @@ In `_library/global/blocks/features/billboards`, replace **all** of the code wit
 ## Housekeeping
 
 1. Delete `fancybox-test` and `features-instructions` blocks from `_library/global/blocks/features`
-2. Check stats after all-sites publish (not required for this project) and remove `_responsive` directory from `static` site.
+2. Check stats after the next all-sites publish (not required for this project) and remove `_responsive` directory from `static` site.
