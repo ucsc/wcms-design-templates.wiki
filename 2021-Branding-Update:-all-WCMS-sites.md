@@ -1,4 +1,14 @@
-## 1. Update global HTML head include file
+## 1. Remove block assignment from campus home templates
+
+Remove `2021-rebrand CSS` block assignment from `CUSTOM HTML HEAD` region in all campus home environment templates:
+
+- [] Home Page
+- [] Landing Page
+- [] Left Navigation Page
+- [] Right Column Page
+- [] Single Column Page 	 	
+
+## 2. Update global HTML head include file
 
 In `static/_include/global-html-head.html`, replace all of the HTML code with the code below, **then publish the file**.
 
@@ -17,7 +27,7 @@ In `static/_include/global-html-head.html`, replace all of the HTML code with th
 <script defer="true" src="https://use.fontawesome.com/releases/v5.0.6/js/all.js"></script>
 ````
 
-## 2. Update Fancybox and Billboard code blocks
+## 3. Update Fancybox and Billboard code blocks
 
 In `_library/global/blocks/features/fancybox`, replace the `[system-view:external]` code with:
 
