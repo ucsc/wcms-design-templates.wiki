@@ -29,24 +29,23 @@ In `static/_include/global-html-head.html`, replace all of the HTML code with th
 
 ## 3. Update Fancybox and Billboard code blocks
 
-In `_library/global/blocks/features/fancybox`, replace the `[system-view:external]` code with:
+In `_library/global/blocks/features/fancybox`, replace **all** of the code with:
 
 ````html
-[system-view:external]
 <link href="//webassets.ucsc.edu/lib/fancybox/source/css/jquery.fancybox.css" rel="stylesheet" type="text/css"/>
 <script charset="utf-8" src="//webassets.ucsc.edu/lib/fancybox/source/js/jquery.fancybox.pack.js" type="text/javascript"></script>
 <script charset="utf-8" src="//webassets.ucsc.edu/js/fancybox.init.js" type="text/javascript"></script>
-[/system-view:external]
 ````
 
-In `_library/global/blocks/features/billboards`, replace the `[system-view:external]` code with:
+In `_library/global/blocks/features/billboards`, replace **all** of the code with:
 
 ````html
-[system-view:external]
 <link href="//webassets.ucsc.edu/lib/owlcarousel/owl-carousel/owl.carousel.css" rel="stylesheet" type="text/css"/>
 <link href="//webassets.ucsc.edu/lib/owlcarousel/owl-carousel/owl.transitions.css" rel="stylesheet" type="text/css"/>
 <script src="//webassets.ucsc.edu/lib/owlcarousel/owl-carousel/owl.carousel.min.js" type="text/javascript"></script>
 <script src="//webassets.ucsc.edu/js/billboards.init.js" type="text/javascript"></script>
-[/system-view:external]
 ````
 
+## Housekeeping
+
+1. Delete `fancybox-test` and `features-instructions` blocks from `_library/global/blocks/features`
