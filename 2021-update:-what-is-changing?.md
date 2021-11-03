@@ -2,8 +2,10 @@ See something wrong with the new look? [Submit an issue](https://form.asana.com/
 
 ## Top nav bar
 
-The global nav bar with common UCSC links and site search goes from blue to white.
+- Old: ![Old nav bar](https://cln.sh/AUW46S/download)
+- New: ![New nav bar](https://cln.sh/c1c9lS8naj3Roy0jxVFd/download)
 
-Old: ![Old nav bar](https://cln.sh/AUW46S/download)
+## Site title and main navigation
 
-New: ![New nav bar](https://cln.sh/c1c9lS8naj3Roy0jxVFd/download)
+- Old: ![Old site title and main nav](https://cln.sh/hwjXkdtxkWemKJEh4lTS/download)
+- New: ![New site title and main nav](https://cln.sh/FLniFYQEHjajrlh3meqF/download)
