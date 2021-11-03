@@ -6,4 +6,4 @@ The global nav bar with common UCSC links and site search goes from blue to whit
 
 ![Old nav bar](https://cln.sh/AUW46S)
 
-![New nav bar](https://cln.sh/jgQ2Qq)
+![New nav bar](https://cln.sh/DV3DGz/download)
