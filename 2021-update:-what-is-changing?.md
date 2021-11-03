@@ -23,3 +23,11 @@ Across all pages, headers will be in a sans-serif font
 
 ### New
 ![New header styles](https://cln.sh/GEPErt0yRdkZ7rx80Ygi/download)
+
+## Four-column footers
+
+### Old
+![Clear BG footer](https://cln.sh/YUUQwzY6SWeobOEZzVMR/download)
+
+### New
+![Gray background footer](https://cln.sh/y58QcqN2SF7PNPIDpX7w/download)
