@@ -14,5 +14,5 @@ New: ![New site title and main nav](https://cln.sh/FLniFYQEHjajrlh3meqF/download
 
 Across all pages, headers will be in a sans-serif font
 
-Old: ![Old header styles](https://cln.sh/AB6hhbMVnr6UvGaM42oP/download)
+Old: ![Old header styles](https://cln.sh/lgeNLsGeZKQWi4XObEfJ/download)
 New: ![New header styles](https://cln.sh/hXyhw9XuVIIZpi6nXFQs/download)
