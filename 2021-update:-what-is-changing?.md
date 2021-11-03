@@ -1,35 +1,33 @@
 See something wrong with the new look? [Submit an issue](https://form.asana.com/?k=6InhT1DQaJkwmLL6plTmlQ&d=758852180640843).
 
-## Top nav bar
+# Top nav bar
 
-### Old
+## Old
 ![Old nav bar](https://cln.sh/AUW46S/download)
-### New
+## New
 ![New nav bar](https://cln.sh/c1c9lS8naj3Roy0jxVFd/download)
 
-****
+# Site title and main navigation
 
-## Site title and main navigation
-
-### Old
+## Old
 ![Old site title and main nav](https://cln.sh/hwjXkdtxkWemKJEh4lTS/download)
-### New
+## New
 ![New site title and main nav](https://cln.sh/FLniFYQEHjajrlh3meqF/download)
 
-## Headers
+# Headers
 
 Across all pages, headers will be in a sans-serif font
 
-### Old
+## Old
 ![Old header styles](https://cln.sh/lgeNLsGeZKQWi4XObEfJ/download)
 
-### New
+## New
 ![New header styles](https://cln.sh/GEPErt0yRdkZ7rx80Ygi/download)
 
-## Four-column footers
+# Four-column footers
 
-### Old
+## Old
 ![Clear BG footer](https://cln.sh/YUUQwzY6SWeobOEZzVMR/download)
 
-### New
+## New
 ![Gray background footer](https://cln.sh/y58QcqN2SF7PNPIDpX7w/download)
