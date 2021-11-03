@@ -2,10 +2,17 @@ See something wrong with the new look? [Submit an issue](https://form.asana.com/
 
 ## Top nav bar
 
-- Old: ![Old nav bar](https://cln.sh/AUW46S/download)
-- New: ![New nav bar](https://cln.sh/c1c9lS8naj3Roy0jxVFd/download)
+Old: ![Old nav bar](https://cln.sh/AUW46S/download)
+New: ![New nav bar](https://cln.sh/c1c9lS8naj3Roy0jxVFd/download)
 
 ## Site title and main navigation
 
-- Old: ![Old site title and main nav](https://cln.sh/hwjXkdtxkWemKJEh4lTS/download)
-- New: ![New site title and main nav](https://cln.sh/FLniFYQEHjajrlh3meqF/download)
+Old: ![Old site title and main nav](https://cln.sh/hwjXkdtxkWemKJEh4lTS/download)
+New: ![New site title and main nav](https://cln.sh/FLniFYQEHjajrlh3meqF/download)
+
+## Headers
+
+Across all pages, headers will be in a sans-serif font
+
+Old: ![Old header styles](https://cln.sh/AB6hhbMVnr6UvGaM42oP/download)
+New: ![New header styles](https://cln.sh/hXyhw9XuVIIZpi6nXFQs/download)
