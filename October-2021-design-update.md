@@ -8,9 +8,9 @@ In `_library/campus-home/templates/`, remove `2021-rebrand` block assignment fro
 - [x] Right Column Page
 - [x] Single Column Page 	 	
 
-## 2. Update global HTML head include file
+## 2. Update internal and external global HTML head
 
-In `_library/global/blocks/uniform-campus-html-head`, replace everything inside `[system-view:internal]` with the code below.
+Internal: In `_library/global/blocks/uniform-campus-html-head`, replace everything inside `[system-view:internal]` with the code below.
 
 ````html
 <link rel="dns-prefetch" href="https://webassets.ucsc.edu"/>
@@ -27,7 +27,7 @@ In `_library/global/blocks/uniform-campus-html-head`, replace everything inside 
 <script defer="true" src="https://use.fontawesome.com/releases/v5.0.6/js/all.js"></script>
 ````
 
-In `static/_include/global-html-head.html`, replace all of the HTML code with the code below, **then publish the file**.
+External: In `static/_include/global-html-head.html`, replace all of the HTML code with the code below, **then publish the file**.
 
 ````html
 <link rel="dns-prefetch" href="https://webassets.ucsc.edu"/>
