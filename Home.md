@@ -1,6 +1,6 @@
 ## November 2021 branding update (all WCMS sites)
 
-- [Step-by-step instructions](https://github.com/ucsc/wcms-design-templates/wiki/October-2021-design-update)
+- [Step-by-step instructions](https://github.com/ucsc/wcms-design-templates/wiki/November-2021-design-update)
 - [What is changing?](https://github.com/ucsc/wcms-design-templates/wiki/2021-update:-what-is-changing%3F)
 - See something wrong with the new look? [Submit an issue](https://form.asana.com/?k=6InhT1DQaJkwmLL6plTmlQ&d=758852180640843).
 
