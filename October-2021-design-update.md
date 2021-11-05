@@ -2,11 +2,11 @@
 
 In `_library/campus-home/templates/`, remove `2021-rebrand` block assignment from `CUSTOM HTML HEAD` region in all campus home environment templates:
 
-- Home Page
-- Landing Page
-- Left Navigation Page
-- Right Column Page
-- Single Column Page 	 	
+- [x] Home Page
+- [x] Landing Page
+- [x] Left Navigation Page
+- [x] Right Column Page
+- [x] Single Column Page 	 	
 
 ## 2. Update global HTML head include file
 
