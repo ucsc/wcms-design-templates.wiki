@@ -13,6 +13,7 @@ In `_library/campus-home/templates/`, remove `2021-rebrand` block assignment fro
 In `_library/global/blocks/uniform-campus-html-head`, replace everything inside `[system-view:internal]` with the code below.
 
 ````html
+<link rel="dns-prefetch" href="https://webassets.ucsc.edu"/>
 <meta charset="UTF-8"/>
 <meta content="IE=edge" http-equiv="X-UA-Compatible"/>
 <meta content="width=device-width, user-scalable=yes, initial-scale=1.0, minimum-scale=1.0" name="viewport"/>
@@ -24,7 +25,6 @@ In `_library/global/blocks/uniform-campus-html-head`, replace everything inside 
 <script src="https://webassets.ucsc.edu/lib/jquery/dist/jquery.js" type="text/javascript"></script>
 <script async="async" src="https://webassets.ucsc.edu/js/main.js?t=20210315124600" type="text/javascript"></script>
 <script defer="true" src="https://use.fontawesome.com/releases/v5.0.6/js/all.js"></script>
-
 ````
 
 In `static/_include/global-html-head.html`, replace all of the HTML code with the code below, **then publish the file**.
